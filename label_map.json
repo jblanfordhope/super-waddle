@@ -1,0 +1,13 @@
+{
+  "DonorAcq": "D540 - Support Drives",
+  "DonorAdv": "D530 - Donor Care",
+  "DonorEng": "D535 - Donor Operations",
+  "SLT": "D800 - Executive",
+  "Tech_Debt": "D810 - Data Science",
+  "Digital": "D100 - Digital Content",
+  "FinAcc": "D600 - Finance & Accounting",
+  "DonorComms": "D541 - Donor Communications",
+  "Product": "D400 - Product Development",
+  "FORMS": "D400 - Product Development",
+  "Marketing": "D520 - Marketing"
+}
